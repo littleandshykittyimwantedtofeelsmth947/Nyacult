@@ -1,0 +1,9 @@
+import requests
+
+api_url = "http://nyacult.site/short"
+data = {"url": "https://example.com"}
+
+resp = requests.post(api_url, json=data)  
+print(resp.text)
+
+resp- {"isgd":"https://is.gd/Lz05hW","kontentino":"https://kntn.ly/317304bf","tr.ee":"https://tr.ee/VV8t2L"}
